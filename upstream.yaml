@@ -1,0 +1,13 @@
+schema_version: "vyges-upstream-v1"
+upstream:
+  type: "bundle"
+  source: "ChipFoundry CF_SRAM_1024x32 commercial SRAM macro"
+  extracted_at: "2026-04-16T15:00:00Z"
+  note: |
+    Vendor-supplied SRAM macro — not derived from an upstream git repo.
+    Files (gds/lef/lib/hdl) are redistributed under Apache 2.0 per the
+    bundled LICENSE. Re-sync not applicable; bump version fields in
+    vyges-metadata.json + README when the vendor ships an updated bundle.
+license:
+  spdx: Apache-2.0
+  file: LICENSE
