@@ -1,7 +1,7 @@
 {
   "$schema": "https://vyges.com/schema/v1/vyges-metadata.schema.json",
   "x-version": "1.0.0",
-  "name": "cf-sram",
+  "name": "cf-sram-1024x32",
   "version": "1.0.0",
   "description": "ChipFoundry CF_SRAM_1024x32 — single-port synchronous SRAM in SKY130 technology. 1024 words × 32 bits, bit-enable write, separate data-in/data-out pins. Commercial-quality hardened macro (GDS/LEF/LIB/stub Verilog). Apache 2.0 licensed. Default SRAM for Vyges soc-generator on Sky130 ASIC targets; replaces OpenRAM-generated sky130_sram_2kbyte_1rw1r_32x512_8 which had known LVS/DRC issues.",
   "license": "Apache-2.0",
@@ -14,7 +14,7 @@
     "memory"
   ],
   "created": "2026-04-16T15:00:00Z",
-  "updated": "2026-04-16T15:00:00Z",
+  "updated": "2026-07-01T20:49:38Z",
   "source": {
     "type": "bundle",
     "url": "https://github.com/vyges-ip/cf-sram",
